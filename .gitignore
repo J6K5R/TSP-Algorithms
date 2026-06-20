@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sqlite
+
+# Build files
+Debug/
+Release/
+x64/
+bin/
+obj/
+
+# Windows
+Thumbs.db
+desktop.ini

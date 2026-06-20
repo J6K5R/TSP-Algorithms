@@ -1,17 +1,30 @@
 # Travelling Salesman Problem Algorithms
 
-Implementation and comparison of different approaches for solving TSP.
+Implementation and comparison of algorithms for solving the Travelling Salesman Problem.
 
-Algorithms:
+## Algorithms
 - Brute Force
-- DFS
-- Branch and Bound
+- Depth First Search
+- Simulated Annealing
 - Genetic Algorithm
 
-Language:
-C++
+## Technologies
+- C++
+- STL
+- Object-Oriented Programming
 
-Features:
-- loading TSP instances from files
-- measuring execution time
-- comparing solution quality
+## Features
+- Implemented exact and heuristic algorithms
+- Tested algorithms on multiple TSP instances
+- Compared execution time and solution quality
+
+## Results
+
+### Execution time comparison
+![Execution time](results/execution_time_comparison.png)
+
+### Solution quality comparison
+![Quality](results/solution_quality_comparison.png)
+
+### Heuristic algorithms comparison
+![Heuristics](results/heuristic_comparison.png)
